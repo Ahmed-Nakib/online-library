@@ -1,5 +1,6 @@
 // src/context/FavoriteContext.tsx
-import { createContext, useContext, useState, ReactNode } from "react";
+import { createContext, useContext, useState } from "react";
+import type { ReactNode } from "react";
 
 // 1️⃣ Type declare আগে
 export type booksType = {
